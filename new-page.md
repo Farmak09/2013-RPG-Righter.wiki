@@ -1,3 +1,3 @@
 new page.
 
-Link to [Home](Home)
+[[new page|Home]]
