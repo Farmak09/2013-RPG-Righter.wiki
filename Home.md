@@ -1,1 +1,1 @@
-[[new page|new page]]
+[[link to new page|new page]]
