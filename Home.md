@@ -1,1 +1,1 @@
-[[new page|Home]]
+[[new page|new page]]
